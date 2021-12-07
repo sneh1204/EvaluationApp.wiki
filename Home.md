@@ -34,7 +34,7 @@ Auth, Examiner, Teams collections are used.
 Base URL - > https://aqueous-anchorage-82599.herokuapp.com/
 
 * **POST** - auth/login - Authenticates a User and returns Token. `Parameters - email, pass. (urlencoded)`
-* **POST** - auth/signup - Registers a User profile and return Token. `Parameters - email, pass, fullname, address. (urlencoded)`
+* **POST** - auth/signup - Registers a Examiner profile and return Token. `Parameters - email, pass, fullname. (urlencoded)`
 * **GET** - profile/view - View your User profile. `Headers - Your valid unexpired Token.`
 * **POST** - register/team - Register teams. `Headers - Your valid unexpired Token. Parameters - teamname, city, participants. (urlencoded)`
 * **GET** - examiners/getAll - Get Examiners details. `Headers - Your valid unexpired Token.`
