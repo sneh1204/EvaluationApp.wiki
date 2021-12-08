@@ -9,10 +9,12 @@ Evaluation App is an android app where the admin can create examiners and teams 
 - BCrypt
 - MongoDB
 - NodeJS
+- Twilio
 
 ### Features -
 - Admin Authentication (Login, Register) is done by AuthO.
 - In Admin Portal, the admin can create examiners, teams.
+- Examiners will get a Twilio SMS containing username and password.
 - Examiners can log in using a username and password.
 - Examiners can evaluate any team.
 - The survey questions are presented in a usable way to the user.
